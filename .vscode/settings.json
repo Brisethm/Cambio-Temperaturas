@@ -1,0 +1,12 @@
+{
+  "java.project.referencedLibraries": [
+    "IUPB_HP2_CambioMonedas_812-main\\lib\\DateChooser.jar",
+    "IUPB_HP2_CambioMonedas_812-main\\lib\\jcommon-1.0.24.jar",
+    "IUPB_HP2_CambioMonedas_812-main\\lib\\jfreechart-1.5.4.jar"
+  ],
+  "java.project.sourcePaths": [
+    ".vscode",
+    "IUPB_HP2_CambioMonedas_812-main\\lib",
+    "IUPB_HP2_CambioMonedas_812-main\\src"
+  ]
+}
